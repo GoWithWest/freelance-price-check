@@ -9,5 +9,11 @@
   "homepage": "https://github.com/GoWithWest/freelance-price-check",
   "repository": "https://github.com/GoWithWest/freelance-price-check",
   "license": "MIT",
-  "keywords": ["freelance", "pricing", "rates", "proposals"]
+  "keywords": [
+    "freelance",
+    "pricing",
+    "rates",
+    "proposals"
+  ],
+  "icon": ".claude-plugin/icon.png"
 }
