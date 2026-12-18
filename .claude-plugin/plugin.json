@@ -17,7 +17,7 @@
   ],
   "icon": ".claude-plugin/icon.jpg",
   "displayName": "Freelance Price Check",
-  "privacyPolicyUrl": "https://go.withwest.net/proposal-kit/privacy",
+  "privacyPolicyUrl": "https://github.com/GoWithWest/freelance-price-check/blob/main/PRIVACY.md",
   "supportUrl": "https://github.com/GoWithWest/freelance-price-check/issues",
   "documentationUrl": "https://github.com/GoWithWest/freelance-price-check#readme",
   "termsOfServiceUrl": "https://github.com/GoWithWest/freelance-price-check/blob/main/LICENSE"
