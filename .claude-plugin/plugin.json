@@ -15,5 +15,10 @@
     "rates",
     "proposals"
   ],
-  "icon": ".claude-plugin/icon.jpg"
+  "icon": ".claude-plugin/icon.jpg",
+  "displayName": "Freelance Price Check",
+  "privacyPolicyUrl": "https://go.withwest.net/proposal-kit/privacy",
+  "supportUrl": "https://github.com/GoWithWest/freelance-price-check/issues",
+  "documentationUrl": "https://github.com/GoWithWest/freelance-price-check#readme",
+  "termsOfServiceUrl": "https://github.com/GoWithWest/freelance-price-check/blob/main/LICENSE"
 }
