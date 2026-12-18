@@ -1,0 +1,13 @@
+{
+  "name": "freelance-price-check",
+  "version": "1.0.0",
+  "description": "Suggests a rate or price for one freelance job from market numbers you paste: sorted values, median and quartiles, outliers flagged, a suggestion with the reasoning, never below your floor. Works only on pasted text.",
+  "author": {
+    "name": "WestLabs",
+    "url": "https://go.withwest.net/proposal-kit/"
+  },
+  "homepage": "https://github.com/GoWithWest/freelance-price-check",
+  "repository": "https://github.com/GoWithWest/freelance-price-check",
+  "license": "MIT",
+  "keywords": ["freelance", "pricing", "rates", "proposals"]
+}
